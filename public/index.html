@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="window-container">
+        <div id="login-screen" class="screen active">
+            <h2>Conexión al Chat</h2>
+            <p>Introduce tu nombre de usuario para continuar.</p>
+            <input type="text" id="username" placeholder="Nombre de usuario..." autocomplete="off" required>
+            <button id="join-btn">Entrar</button>
+        </div>
+
+        <div id="chat-screen" class="screen" style="display: none;">
+            <ul id="messages"></ul>
+            <form id="form" action="">
+                <input id="input" autocomplete="off" placeholder="Escribe un mensaje..." maxlength="300" required />
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
